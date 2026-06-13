@@ -1,0 +1,416 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.hero-section{
+    background-image: url(Photos/Fon1.png);
+    background-repeat: no-repeat;
+    width: 99vw;
+    height: 85vh;
+}
+header{
+    width: 99vw;
+    height: 12vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+nav{
+    width: 86vw;
+    display: flex;
+    justify-content: space-around;
+}
+.nav-menu{
+    width: 30vw;
+    display: flex;
+    justify-content: space-around;
+    color: white;
+}
+.nav-menu ul{
+    width: 20vw;
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+    font-size: 16px;
+}
+.nav-menu ul li a {
+    text-decoration: none;
+    color: white;
+}
+.nav-menu li:hover{
+    text-decoration: underline;
+}
+.hero-content{
+    width: 99vw;
+    height: 20vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.hero-content-inner h1{
+    color: white;
+    font-size: 110px;
+    font-weight: 300;
+    display: flex;
+    justify-content: center;
+}
+.hero-content-inner p{
+    color: white;
+    font-size: 30px;
+    font-weight: 300;
+    text-align: center;
+    height: 8vh;
+}
+.hero-content-inner h2{
+    color: white;
+    font-size: 40px;
+    font-weight: 300;
+    display: flex;
+    justify-content: center;
+}
+.scroll-indicator{
+    width: 15vw;
+    height: 30vh;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+}
+.about-section{
+    background-color: #202020;
+}
+.about-wrapper{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    justify-content: center;
+}
+.about-image-wrapper{
+    height: 800px;
+    display: flex;
+    align-items: center;
+}
+.about-image{
+    width: 580px;
+    height: 690px;
+}
+.about-text-block{
+    display: flex;
+    justify-content: start;
+}
+.about-text-inner{
+    width: 1000px;
+    height: 540px;
+    background-color: #262D30;
+    position: relative;
+    right: 5vh;
+}
+.about-intro{
+    width: 35vw;
+    height: 25vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 28px;
+    font-weight: 600;
+}
+.about-description{
+    width: 52vw;
+    height: 20vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.about-description-inner{
+    color: white;
+    font-size: 24px;
+    font-weight: 300;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 46vw;
+    height: 10vh;
+}
+.principles-wrapper{
+    display: flex;
+    justify-content: space-around;
+}
+.principles-title{
+    position: relative;
+    bottom: 75vh;
+    color: white;
+    font-size: 35px;
+    font-weight: 300;
+    display: flex;
+    justify-content: center;
+}
+.principles-row-top{
+    width: 50vw;
+    display: flex;
+    justify-content: space-around;
+}
+.principles-row-top-inner{
+    width: 44vw;
+    display: flex;
+    justify-content: center;
+}
+.principle-card{
+    width: 25vw;
+    height: 15vh;
+    color: white;
+    position: relative;
+    bottom: 70vh;
+}
+.principle-card h1{
+    color: #FFFFFF1A;
+    font-size: 90px;
+    font-weight: 700;
+}
+.principle-card h2{
+    font-size: 25px;
+    height: 7vh;
+    font-weight: 400;
+}
+.principle-card p{
+    font-size: 18px;
+    width: 19.5vw;
+    font-weight: 300;
+}
+.principles-row-bottom{
+    width: 50vw;
+    display: flex;
+    justify-content: space-around;
+}
+.principles-row-bottom-inner{
+    width: 44vw;
+    display: flex;
+    justify-content: center;
+}
+.principle-card-alt{
+    width: 25vw;
+    height: 15vh;
+    color: white;
+    position: relative;
+    bottom: 50vh;
+}
+.principle-card-alt h1{
+    color: #FFFFFF1A;
+    font-size: 90px;
+    font-weight: 700;
+}
+.principle-card-alt h2{
+    font-size: 25px;
+    height: 5vh;
+    font-weight: 400;
+}
+.principle-card-alt p{
+    font-size: 18px;
+    width: 19.5vw;
+    font-weight: 300;
+}
+.stats-bar{
+    display: flex;
+    justify-content: space-around;
+    position: relative;
+    left: 10vw;
+    bottom: 30vh;
+    width: 628px;
+    height: 208px;
+    background-color: #262D30;
+    color: white;
+}
+.stat-item{
+    position: relative;
+    top: 8vh;
+    display: flex;
+    justify-content: space-around;
+}
+.stat-item h1{
+    position: relative;
+    left: 1vw;
+    font-size: 50px;
+    font-weight: 400;
+}
+.stat-item p{
+    width: 170px;
+    height: 65px;
+    position: relative;
+    left: 2vw;
+    font-size: 20px;
+    font-weight: 400;
+}
+.portfolio-label{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    bottom: 6vh;
+    color: white;
+    font-size: 35px;
+    font-weight: 400;
+}
+.portfolio-row-top{
+    display: flex;
+    justify-content: space-around;
+}
+.portfolio-item-dolina{
+    color: white;
+    width: 959px;
+    height: 638px;
+    background-image: url(Photos/portfolio-1.png);
+    background-repeat: no-repeat;
+}
+.portfolio-item-dolina p{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 638px;
+    font-size: 36px;
+    font-weight: 300;
+}
+.portfolio-item-vinograd{
+    color: white;
+    width: 959px;
+    height: 638px;
+    background-image: url(Photos/portfolio-2.jpg);
+    background-repeat: no-repeat;
+}
+.portfolio-item-vinograd p{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 638px;
+    font-size: 36px;
+    font-weight: 300;
+}
+.portfolio-row-bottom{
+    display: flex;
+    justify-content: space-around;
+}
+.portfolio-item-dolina-alt{
+    color: white;
+    width: 959px;
+    height: 638px;
+    background-image: url(Photos/portfolio-4.jpg);
+    background-repeat: no-repeat;
+}
+.portfolio-item-dolina-alt p{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 638px;
+    font-size: 36px;
+    font-weight: 300;
+}
+.portfolio-item-vinograd-alt{
+    color: white;
+    width: 960px;
+    height: 638px;
+    background-image: url(Photos/portfolio-3.jpg);
+    background-repeat: no-repeat;
+}
+.portfolio-item-vinograd-alt p{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 638px;
+    font-size: 36px;
+    font-weight: 300;
+}
+.portfolio-cta{
+    width: 99.2vw;
+    height: 15vh;
+    background-color: #202020;
+}
+.portfolio-cta-inner{
+    height: 11vh;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+}
+.portfolio-cta-inner button{
+    display: flex;
+    justify-content: space-around;
+    width: 359px;
+    height: 58px;
+    background-color: #202020;
+    border:1px solid #FFFFFF;
+}
+.portfolio-cta-inner button p{
+    display: flex;
+    align-items: center;
+    font-size: 24px;
+    font-weight: 400;
+    color: white;
+}
+.footer-section{
+    background-color: #202020;
+}
+.footer-title{
+    width: 99vw;
+    height: 8vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.footer-title-inner p{
+    color: white;
+    font-size: 30px;
+    font-weight: 300;
+}
+.footer-content{
+    width: 99vw;
+    display: flex;
+    justify-content: space-around;
+}
+.footer-info-wrapper{
+    height: 42vh;
+    display: flex;
+    align-items: end;
+}
+.footer-info h1{
+    font-size: 28px;
+    color: white;
+    font-weight: 400;
+    height: 8vh;
+}
+.footer-info h2{
+    color: white;
+    font-size: 28px;
+    font-weight: 400;
+    height: 5vh;
+}
+.footer-info h3{
+    color: white;
+    font-size: 28px;
+    font-weight: 400;
+    height: 5vh;
+}
+.footer-info .phone-primary{
+    color: white;
+    font-size: 28px;
+    font-weight: 400;
+    height: 5vh;
+}
+.footer-info .phone-secondary{
+    color: white;
+    font-size: 28px;
+    font-weight: 400;
+    height: 5vh;
+}
+.footer-social{
+    width: 99vw;
+    height: 28vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.footer-social p{
+    color: white;
+    height: 5vh;
+    font-size: 25px;
+    font-weight: 400;
+}

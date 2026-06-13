@@ -1,0 +1,394 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.process-section {
+    width: 99vw;
+}
+.process-section-inner {
+    display: flex;
+    justify-content: space-around;
+}
+.process-sidebar {
+    width: 820px;
+    height: 1390px;
+    background-image: url(Photo/City\ _\ Kitchen-Living-Hall\ _\ 0006_\ 1.png);
+}
+.process-sidebar p {
+    position: relative;
+    top: 60vh;
+    left: 7.5vw;
+    color: white;
+    font-size: 70px;
+    font-weight: 500;
+}
+.process-content {
+    width: 1200px;
+    height: 1390px;
+    background-color: #202020;
+}
+nav {
+    width: 35vw;
+    height: 8vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.process-nav-wrapper {
+    width: 50vw;
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.nav-menu {
+    width: 30vw;
+    display: flex;
+    justify-content: space-around;
+    color: white;
+}
+.nav-menu ul {
+    width: 20vw;
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+    font-size: 16px;
+}
+.nav-menu ul li a {
+    text-decoration: none;
+    color: white;
+}
+.nav-menu li:hover {
+    text-decoration: underline;
+}
+.process-stages-wrapper {
+    display: flex;
+    justify-content: center;
+}
+.process-stages-inner {
+    width: 42vw;
+    display: flex;
+    justify-content: space-around;
+}
+.stage-item {
+    position: relative;
+    left: 10vh;
+    top: 5vh;
+}
+.stages-image {
+    position: relative;
+    top: 5vh;
+}
+.stage-item-inner {
+    width: 25vw;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+}
+.stage-item-inner h1 {
+    font-size: 90px;
+    font-weight: 700;
+    color: #FFFFFF1A;
+}
+.stage-item-inner p {
+    width: 16vw;
+    font-size: 25px;
+    font-weight: 400;
+    position: relative;
+    top: 4vh;
+}
+.stage-description p {
+    color: white;
+    font-size: 18px;
+    font-weight: 300;
+    height: 8vh;
+}
+.stage-description h2 {
+    color: white;
+    font-size: 18px;
+    font-weight: 300;
+}
+.stage-item-alt {
+    position: relative;
+    left: 10vh;
+    top: 10vh;
+}
+.stage-item-alt-inner {
+    width: 35vw;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+}
+.stage-item-alt-inner h1 {
+    font-size: 90px;
+    font-weight: 700;
+    color: #FFFFFF1A;
+}
+.stage-item-alt-inner p {
+    width: 25vw;
+    font-size: 25px;
+    font-weight: 400;
+    position: relative;
+    top: 4vh;
+}
+.stage-description-alt p {
+    color: white;
+    font-size: 18px;
+    font-weight: 300;
+    height: 8vh;
+}
+.stage-item-alt2 {
+    position: relative;
+    left: 10vh;
+    top: 10vh;
+}
+.stage-item-alt2-inner {
+    width: 35vw;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+}
+.stage-item-alt2-inner h1 {
+    font-size: 90px;
+    font-weight: 700;
+    color: #FFFFFF1A;
+}
+.stage-item-alt2-inner p {
+    width: 25vw;
+    font-size: 25px;
+    font-weight: 400;
+    position: relative;
+    top: 4vh;
+}
+.stage-description-alt2 p {
+    color: white;
+    font-size: 18px;
+    font-weight: 300;
+    height: 8vh;
+}
+.stage-item-alt3 {
+    position: relative;
+    left: 10vh;
+    top: 10vh;
+}
+.stage-item-alt3-inner {
+    width: 35vw;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+}
+.stage-item-alt3-inner h1 {
+    font-size: 90px;
+    font-weight: 700;
+    color: #FFFFFF1A;
+}
+.stage-item-alt3-inner p {
+    width: 25vw;
+    font-size: 25px;
+    font-weight: 400;
+    position: relative;
+    top: 4vh;
+}
+.stage-description-alt3 p {
+    color: white;
+    font-size: 18px;
+    font-weight: 300;
+    height: 8vh;
+}
+.stage-item-alt4{
+    position: relative;
+    left: 10vh;
+    top: 15vh;
+}
+.stage-item-alt4-inner {
+    width: 35vw;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+}
+.stage-item-alt4-inner h1 {
+    font-size: 90px;
+    font-weight: 700;
+    color: #FFFFFF1A;
+}
+.stage-item-alt4-inner p {
+    width: 25vw;
+    font-size: 25px;
+    font-weight: 400;
+    position: relative;
+    top: 4vh;
+}
+.stage-description-alt4 p {
+    color: white;
+    font-size: 18px;
+    font-weight: 300;
+    height: 8vh;
+}
+.stage-item-alt5{
+    position: relative;
+    left: 10vh;
+    top: 15vh;
+}
+.stage-item-alt5-inner {
+    width: 35vw;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+}
+.stage-item-alt5-inner h1 {
+    font-size: 90px;
+    font-weight: 700;
+    color: #FFFFFF1A;
+}
+.stage-item-alt5-inner p {
+    width: 25vw;
+    font-size: 25px;
+    font-weight: 400;
+    position: relative;
+    top: 4vh;
+}
+.stage-description-alt5 p {
+    color: white;
+    font-size: 18px;
+    font-weight: 300;
+    height: 8vh;
+}
+.supervision-content{
+    width: 1085px;
+    height: 1125px;
+    background-color: #202020;
+    position: relative;
+}
+.supervision-image{
+    width: 820px;
+    height:1125px ;
+    background-image: url(Photo/number2.png);
+}
+.supervision-image p{
+    position: relative;
+    top: 58vh;
+    display: flex;
+    justify-content: center;
+    color: white;
+    font-size: 70px;
+    font-weight: 500;
+}
+.supervision-wrapper {
+    display: flex;
+    justify-content: center;
+}
+.supervision-wrapper-inner{
+    width: 99vw;
+    display: flex;
+    justify-content: space-around;
+}
+.supervision-content h1{
+    color: white;
+    font-size: 40px;
+    font-weight:300;
+    position: relative;
+    top: 29vh;
+    left: 18vw;
+}
+.supervision-content img{
+    position: relative;
+    top: 29vh;
+    left: 18vw;
+    width: 16vw;
+}
+.supervision-content h2{
+    position: relative;
+    top: 32vh;
+    left: 10vw;
+    width: 36vw;
+    color: white;
+    font-size: 20px;
+    font-weight: 400;
+}
+.supervision-content h3{
+    position: relative;
+    top: 34vh;
+    left: 10vw;
+    color: white;
+    font-size: 20px;
+    font-weight: 400;
+}
+.supervision-content .supervision-note{
+    color: white;
+    font-size: 20px;
+    font-weight: 400;
+    position: relative;
+    top: 36vh;
+    left: 10vw;
+    width: 34vw;
+}
+.supervision-extra p{
+    color: white;
+    font-size: 20px;
+    font-weight: 400;
+    position: relative;
+    top: 38vh;
+    left: 10vw;
+    width: 32vw;
+}
+.supervision-btn{
+    position: relative;
+    top: 50vh;
+    left: 15vw;
+    width: 400px;
+    height: 40px;
+    background-color: #202020;
+    color: white;
+    font-size: 16px;
+    font-weight: 400;
+    border:  1px solid white;
+}
+.footer-section{
+    background-color: #202020;
+    height: 60vh;
+}
+.footer-title{
+    width: 99vw;
+    height: 20vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.footer-title-inner p{
+    color: white;
+    font-size: 30px;
+    font-weight: 300;
+}
+.footer-content{
+    width: 99vw;
+    display: flex;
+    justify-content: space-around;
+}
+.footer-info h1{
+    color: white;
+    font-size: 25px;
+    font-weight:400;
+    height: 8vh;
+}
+.footer-info h2{
+    color: white;
+    font-size: 25px;
+    font-weight:400;
+    height: 5vh;
+}
+.footer-info p{
+    color: white;
+    font-size: 25px;
+    font-weight:400;
+    height: 5vh;
+}
+.footer-social p{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 20px;
+    font-weight: 400;
+    height: 8vh;
+}
